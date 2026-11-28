@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Phuket Villas for Sale</title>
+  <link>https://luxfarang.com/en</link>
+  <description>Pool villas for sale in Phuket, Thailand, by Lux Farang real estate agency</description>
+  <language>en</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/villas-en.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Phuket Pool Villa for Sale, 2 Bedrooms, 177 m² — Utopia Nai Harn</title>
+    <link>https://luxfarang.com/en/listing/utopia-nai-harn-villa-2-spalni-177?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=villas_en</link>
+    <description>Two-storey 177 m² villa in the Utopia Nai Harn complex, Phuket: 2 bedrooms, 3 bathrooms, private pool and terrace. Fully furnished and ready to move in. Completed in 2019 and hotel-managed, with shared pools, gym, spa, rooftop restaurant and 24-hour security. Walking distance to Nai Harn Beach. Price 12,000,000 THB (about $354,000), leasehold. #Phuket #PhuketVilla #ThailandRealEstate</description>
+    <enclosure url="https://pin.luxfarang.com/cards/utopia-nai-harn-villa-2-spalni-177-en.jpg" type="image/jpeg" length="381062"/>
+    <guid isPermaLink="false">lf-en-utopia-nai-harn-villa-2-spalni-177-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:12:56 GMT</pubDate>
+  </item>
+  <item>
+    <title>Phuket Pool Villa for Sale, 3 Bedrooms, 165 m² — Suksan Beachwalk, Mai Khao</title>
+    <link>https://luxfarang.com/en/listing/suksan-beachwalk-villa-3-spalni-165?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=villas_en</link>
+    <description>Single-storey 165 m² villa at Suksan Beachwalk in Mai Khao, north Phuket: 3 bedrooms, 3 bathrooms, 327–382 m² plot, open-edge private pool and garden. Open-plan living, dining and kitchen with glass doors to the pool. A gated estate of only 8 homes. Completion Q4 2027. From 14,900,000 THB (about $446,000). #Phuket #PhuketVilla #ThailandRealEstate</description>
+    <enclosure url="https://pin.luxfarang.com/cards/suksan-beachwalk-villa-3-spalni-165-en.jpg" type="image/jpeg" length="352084"/>
+    <guid isPermaLink="false">lf-en-suksan-beachwalk-villa-3-spalni-165-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:13:56 GMT</pubDate>
+  </item>
+</channel>
+</rss>
