@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Кондо на Пхукете: продажа</title>
+  <link>https://luxfarang.com</link>
+  <description>Кондо и апартаменты на продажу на Пхукете от агентства недвижимости Lux Farang</description>
+  <language>ru</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/condo-sale-ru.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Кондо на Пхукете, 2 спальни, 67–69 м² — Utopia Karon, Карон</title>
+    <link>https://luxfarang.com/listing/utopia-karon-2-spalni?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=condo-sale-ru</link>
+    <description>Кондо на продажу — Utopia Karon, Карон. 2 спальни, 2 санузла, 67–69 м², бассейн. Квартира 67–69 м²: две спальни, два санузла и общая гостиная, совмещённая с кухней и обеденной зоной. Спальни разнесены, поэтому в квартире удобно жить вдвоём с детьми или вдвоём с друзьями, не мешая друг другу. Квартиры сдаются с мебелью и техникой. Двухспальные квартиры бывают с видом на горы и с видом на море. Объект сдан. Цена 7 800 000 ฿. #Пхукет #КондоНаПхукете #НедвижимостьТаиланда</description>
+    <enclosure url="https://pin.luxfarang.com/cards/utopia-karon-2-spalni.jpg" type="image/jpeg" length="293386"/>
+    <guid isPermaLink="false">lf-ru-utopia-karon-2-spalni-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:57:01 GMT</pubDate>
+  </item>
+</channel>
+</rss>

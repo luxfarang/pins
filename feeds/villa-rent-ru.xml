@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Аренда вилл на Пхукете</title>
+  <link>https://luxfarang.com</link>
+  <description>Виллы в аренду на Пхукете от агентства недвижимости Lux Farang</description>
+  <language>ru</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/villa-rent-ru.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Аренда виллы на Пхукете, 3 спальни, 300 м² — Раваи</title>
+    <link>https://luxfarang.com/listing/villa-mangosteen-rawai?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=villa-rent-ru</link>
+    <description>Вилла в аренду — Раваи. 3 спальни, 3 санузла, 300 м², бассейн. Городская вилла на трёх уровнях в двух километрах от пляжа Раваи. Главное здесь — кровля: бассейн, навес с гамаком и качелями, шезлонги и панорама на зелень, посёлок и холмы юга Пхукета. Спальни разведены по этажам, у каждой свой санузел. На верхнем уровне — бассейн с бортиком по грудь, рядом лаунж с диваном и винтовая лестница на нижний этаж. Аренда 80 000 ฿ в месяц. #Пхукет #АрендаВиллы #ВиллаНаПхукете</description>
+    <enclosure url="https://pin.luxfarang.com/cards/villa-mangosteen-rawai.jpg" type="image/jpeg" length="226978"/>
+    <guid isPermaLink="false">lf-ru-villa-mangosteen-rawai-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:56:54 GMT</pubDate>
+  </item>
+</channel>
+</rss>

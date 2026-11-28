@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Жизнь и недвижимость на Пхукете</title>
+  <link>https://luxfarang.com</link>
+  <description>Статьи о жизни и покупке недвижимости на Пхукете от Lux Farang</description>
+  <language>ru</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/blog-ru.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Аренда апартаментов в Sunny Moon на Пхукете у пляжа Найхарн</title>
+    <link>https://luxfarang.com/blog/arenda-sunny-moon-phuket-naiharn?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=blog-ru</link>
+    <description>Аренда апартаментов в Sunny Moon (Сани Мун) у пляжа Найхарн: студии и 1–3 спальни. Lux Farang официальный партнёр, бронь посуточно и на месяц. Аренда апартаментов в Sunny Moon (по-русски чаще пишут «Сани Мун» или «Санни Мун») открыта: корпуса 1 и 2 нового комплекса у пляжа Найхарн сданы, и в них уже можно заселиться. #Пхукет #ЖизньНаПхукете #НедвижимостьТаиланда</description>
+    <enclosure url="https://pin.luxfarang.com/cards/blog-arenda-sunny-moon-phuket-naiharn.jpg" type="image/jpeg" length="283963"/>
+    <guid isPermaLink="false">lf-ru-blog-arenda-sunny-moon-phuket-naiharn-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:57:14 GMT</pubDate>
+  </item>
+</channel>
+</rss>

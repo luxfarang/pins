@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Phuket Villas for Rent</title>
+  <link>https://luxfarang.com/en</link>
+  <description>Villas for rent in Phuket, Thailand, by Lux Farang real estate agency</description>
+  <language>en</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/villa-rent-en.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Phuket Villa for Rent, 3 Bedrooms, 300 m² — Rawai</title>
+    <link>https://luxfarang.com/en/listing/villa-mangosteen-rawai?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=villa-rent-en</link>
+    <description>Villa for rent — Rawai. 3 bedrooms, 3 bathrooms, 300 m², pool. A townhouse-style villa on three levels, two kilometres from Rawai Beach. The roof is the point of the place: a pool, a canopy with a hammock and a swing, sun loungers and a panorama over the greenery, the neighbourhood and the hills of southern Phuket. The bedrooms are spread across the floors, each with its own bathroom. Rent 80,000 THB (about $2,440) per month. #Phuket #PhuketVilla #PhuketRentals</description>
+    <enclosure url="https://pin.luxfarang.com/cards/villa-mangosteen-rawai-en.jpg" type="image/jpeg" length="228932"/>
+    <guid isPermaLink="false">lf-en-villa-mangosteen-rawai-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:56:57 GMT</pubDate>
+  </item>
+</channel>
+</rss>

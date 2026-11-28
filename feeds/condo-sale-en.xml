@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Phuket Condos for Sale</title>
+  <link>https://luxfarang.com/en</link>
+  <description>Condos and apartments for sale in Phuket, Thailand, by Lux Farang real estate agency</description>
+  <language>en</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/condo-sale-en.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Phuket Condo for Sale, 2 Bedrooms, 67–69 m² — Utopia Karon, Karon</title>
+    <link>https://luxfarang.com/en/listing/utopia-karon-2-spalni?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=condo-sale-en</link>
+    <description>Condo for sale — Utopia Karon, Karon. 2 bedrooms, 2 bathrooms, 67–69 m², pool. A 67 to 69 m² unit with two bedrooms, two bathrooms and a shared living room with an open kitchen and dining area. The bedrooms are on opposite sides, so a family with children or two couples can live here without disturbing each other. Units come furnished with appliances. Two-bedroom units come with mountain or sea views. Completed. Price 7,800,000 THB (about $230,000). #Phuket #PhuketCondo #ThailandRealEstate</description>
+    <enclosure url="https://pin.luxfarang.com/cards/utopia-karon-2-spalni-en.jpg" type="image/jpeg" length="295956"/>
+    <guid isPermaLink="false">lf-en-utopia-karon-2-spalni-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:57:04 GMT</pubDate>
+  </item>
+</channel>
+</rss>

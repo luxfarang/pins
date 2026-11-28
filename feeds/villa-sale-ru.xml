@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Виллы на Пхукете: продажа</title>
+  <link>https://luxfarang.com</link>
+  <description>Виллы на продажу на Пхукете от агентства недвижимости Lux Farang</description>
+  <language>ru</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/villa-sale-ru.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Вилла с бассейном на Пхукете, 3 спальни, 165 м² — Suksan Beachwalk, Май Кхао</title>
+    <link>https://luxfarang.com/listing/suksan-beachwalk-villa-3-spalni-165?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=villa-sale-ru</link>
+    <description>Одноэтажная вилла 165 м² в посёлке Suksan Beachwalk на севере Пхукета: 3 спальни, 3 санузла, участок 327–382 м², частный бассейн с переливным краем и сад. Гостиная, столовая и кухня объединены и открываются к бассейну. В посёлке всего 8 домов. Сдача IV кв. 2027. Цена от 14 900 000 бат. #Пхукет #МайКхао #вилласбассейном</description>
+    <enclosure url="https://pin.luxfarang.com/cards/suksan-beachwalk-villa-3-spalni-165.jpg" type="image/jpeg" length="346573"/>
+    <guid isPermaLink="false">lf-suksan-beachwalk-villa-3-spalni-165-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:06:58 GMT</pubDate>
+  </item>
+  <item>
+    <title>Вилла с бассейном на Пхукете, 2 спальни, 177 м² — Utopia Nai Harn, Найхарн</title>
+    <link>https://luxfarang.com/listing/utopia-nai-harn-villa-2-spalni-177?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=villa-sale-ru</link>
+    <description>Двухэтажная вилла 177 м² в комплексе Utopia Nai Harn: 2 спальни, 3 санузла, своя терраса и частный бассейн. Мебель и техника, готова к заселению. Комплекс сдан в 2019 году и работает под отельным управлением: общие бассейны, спа, тренажёрный зал, ресторан на крыше, охрана. До пляжа Найхарн пешком. Цена 12 000 000 бат, Leasehold. #Пхукет #Найхарн #вилласбассейном</description>
+    <enclosure url="https://pin.luxfarang.com/cards/utopia-nai-harn-villa-2-spalni-177.jpg" type="image/jpeg" length="377574"/>
+    <guid isPermaLink="false">lf-utopia-nai-harn-villa-2-spalni-177-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:05:58 GMT</pubDate>
+  </item>
+</channel>
+</rss>

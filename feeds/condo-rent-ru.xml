@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Аренда кондо на Пхукете</title>
+  <link>https://luxfarang.com</link>
+  <description>Кондо и апартаменты в аренду на Пхукете от агентства недвижимости Lux Farang</description>
+  <language>ru</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/condo-rent-ru.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Аренда кондо на Пхукете, Студия, 32 м² — Utopia Max, Найхарн</title>
+    <link>https://luxfarang.com/listing/utopia-max-studiya-32-1-etazh-arenda?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=condo-rent-ru</link>
+    <description>Кондо в аренду — Utopia Max, Найхарн. Студия, 1 санузел, 32 м², бассейн. Студия 32 м² на первом этаже Utopia Max, корпуса зоны Utopia Dream (U2) на Найхарне. Панорамные окна и дверь выходят на собственную террасу с газоном, за садом видны горы. До моря около 10 минут. Интерьер в японском стиле: светлое дерево, ширмы сёдзи и зона с татами. Двуспальная кровать на подиуме, телевизор, кондиционер, открытые полки и шкаф. Аренда 30 000 ฿ в месяц. #Пхукет #АрендаКондо #КондоНаПхукете</description>
+    <enclosure url="https://pin.luxfarang.com/cards/utopia-max-studiya-32-1-etazh-arenda.jpg" type="image/jpeg" length="218405"/>
+    <guid isPermaLink="false">lf-ru-utopia-max-studiya-32-1-etazh-arenda-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:57:07 GMT</pubDate>
+  </item>
+</channel>
+</rss>

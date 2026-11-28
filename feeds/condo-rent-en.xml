@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lux Farang — Phuket Condos for Rent</title>
+  <link>https://luxfarang.com/en</link>
+  <description>Condos and apartments for rent in Phuket, Thailand, by Lux Farang real estate agency</description>
+  <language>en</language>
+  <atom:link href="https://pin.luxfarang.com/feeds/condo-rent-en.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Phuket Condo for Rent, Studio, 32 m² — Utopia Max, Nai Harn</title>
+    <link>https://luxfarang.com/en/listing/utopia-max-studiya-32-1-etazh-arenda?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign=condo-rent-en</link>
+    <description>Condo for rent — Utopia Max, Nai Harn. Studio, 1 bathroom, 32 m², pool. A 32 m² studio on the ground floor of Utopia Max, a building in the Utopia Dream (U2) zone in Nai Harn. Floor-to-ceiling windows and a door open onto a private terrace with a lawn, with mountains beyond the garden. The sea is about 10 minutes away. A Japanese-style interior: light wood, shoji screens and a tatami area. Rent 30,000 THB (about $880) per month. #Phuket #PhuketCondo #PhuketRentals</description>
+    <enclosure url="https://pin.luxfarang.com/cards/utopia-max-studiya-32-1-etazh-arenda-en.jpg" type="image/jpeg" length="216519"/>
+    <guid isPermaLink="false">lf-en-utopia-max-studiya-32-1-etazh-arenda-v1</guid>
+    <pubDate>Sat, 28 Nov 2026 17:57:11 GMT</pubDate>
+  </item>
+</channel>
+</rss>
